@@ -5,7 +5,7 @@ Steps for this project:
 2. Use sample code to test that the sensors work
 3. Interface both sensors with the arduino to accomplish goal
 4. Build the working model of self-draining reservoir using cup
-5. Demos of the sensors working.
+5. Demo of self-draining cup working
 
 **How They Work:**
 
@@ -17,8 +17,12 @@ Servo Motor - A servo motor is an electromechanical device that produces velocit
 
 Three separate arduino IDE files are provided for this project. Two are used to do simple tests that show if the servo motor and water level sensor are working properly, and one is the main code for the project that utilizes both sensors to create the self draining reservoir. The test for the servo motor will just have it rotate to a certain degree, and the test for the water level sensor will output values to the serial monitor to show that it is working.
 
-In the README file, you can find schematics that show how these two sensors are hooked up to the arduino. 
+In the README file, you can find schematics that show how these two sensors are hooked up to the arduino. The water level sensor consists of power, ground and signal pins. The signal for this sensor is an analog signal and is hooked up to the A0 pin of the arduino, this will allow for the output values to be viewed on the serial monitor. The servo motor consists of power, ground and signal pins similar to the water level sensor, the only difference is the servo is controlled through a pulse signal, so it is connected to digital pin 9 which sends pulses to tell the servo to change angles. Again, these descriptions can be observed in the README file, where schematics are provided to provide clarification. 
 
-**Demos**
+Below is a demo of the finished project!
+
+**Demo**
+
+https://youtu.be/2RZf97Jk8Xc
 
 
