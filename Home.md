@@ -1,5 +1,4 @@
 Welcome to the 387-Final-Project-Self-Draining-Cup wiki!
-Welcome to the WaterLevelSensorInterfacing wiki!
 
 Steps for this project:
 1. Determine how the sensors work.
