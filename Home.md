@@ -38,4 +38,12 @@ The two biggest challenges I faced in this project were calibrating the water le
 
 https://youtu.be/2RZf97Jk8Xc
 
+**References**
+
+The two references listed below provided the schematics and sample codes for testing the two sensors, the main code, for this project was written from scratch.
+
+https://www.arduino.cc/en/Tutorial/LibraryExamples/Sweep
+
+https://lastminuteengineers.com/water-level-sensor-arduino-tutorial/
+
 
